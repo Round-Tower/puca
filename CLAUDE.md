@@ -1,5 +1,3 @@
-@.claude/project-memory.md
-
 # Púca
 
 Round Tower's open-source, OWASP-mapped white-hat security testing kit.
