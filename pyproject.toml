@@ -12,7 +12,7 @@ license = "MIT"
 authors = [{ name = "Kevin Murphy", email = "kevin@round-tower.ie" }]
 dependencies = [
     "requests>=2.34.2",
-    "PyYAML>=6.0",
+    "PyYAML>=6.0.5",
 ]
 
 [project.optional-dependencies]
